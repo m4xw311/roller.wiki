@@ -4,7 +4,8 @@
 * Dependency management
 * Idempotence
 * Rollback
+* Standard library of changes
 ### Example Use Cases
 * Cloud infrastructure management
 * Application upgrade/downgrade
-* RDBMS Change Deployment and Rollback
+* RDBMS change deployment and rollback
